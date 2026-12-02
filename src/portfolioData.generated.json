@@ -50,50 +50,6 @@
       "brief": "本页展示“1C4D场景渲染”文件夹中的全部作品。"
     },
     {
-      "id": "category-2-project-1",
-      "title": "国内KV海报",
-      "en": "",
-      "group": "KV海报视觉",
-      "scope": "KV海报视觉",
-      "year": "2026",
-      "image": "/portfolio-site-source/2KV%E6%B5%B7%E6%8A%A5%E8%A7%86%E8%A7%89/%E5%9B%BD%E5%86%85KV%E6%B5%B7%E6%8A%A5/%E8%8A%82%E5%BA%86KV%E6%B5%B7%E6%8A%A5.JPG",
-      "coverType": "image",
-      "previewPosition": "center",
-      "previewViewBox": "inset(49.5% 0 36.5% 0)",
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/portfolio-site-source/2KV%E6%B5%B7%E6%8A%A5%E8%A7%86%E8%A7%89/%E5%9B%BD%E5%86%85KV%E6%B5%B7%E6%8A%A5/%E4%BA%A7%E5%93%81%E7%9B%B4%E9%80%9A%E8%BD%A6.JPG",
-          "title": "产品直通车"
-        },
-        {
-          "type": "image",
-          "src": "/portfolio-site-source/2KV%E6%B5%B7%E6%8A%A5%E8%A7%86%E8%A7%89/%E5%9B%BD%E5%86%85KV%E6%B5%B7%E6%8A%A5/%E5%AE%A0%E7%89%A9%E7%94%A8%E5%93%81KV%E6%B5%B7%E6%8A%A5.JPG",
-          "title": "宠物用品KV海报"
-        },
-        {
-          "type": "image",
-          "src": "/portfolio-site-source/2KV%E6%B5%B7%E6%8A%A5%E8%A7%86%E8%A7%89/%E5%9B%BD%E5%86%85KV%E6%B5%B7%E6%8A%A5/%E5%AE%B6%E5%85%B7KV%E6%B5%B7%E6%8A%A5.JPG",
-          "title": "家具KV海报"
-        },
-        {
-          "type": "image",
-          "src": "/portfolio-site-source/2KV%E6%B5%B7%E6%8A%A5%E8%A7%86%E8%A7%89/%E5%9B%BD%E5%86%85KV%E6%B5%B7%E6%8A%A5/%E8%8A%82%E5%BA%86KV%E6%B5%B7%E6%8A%A5.JPG",
-          "title": "节庆KV海报",
-          "detailViewBox": "inset(6% 0 0 0)"
-        },
-        {
-          "type": "image",
-          "src": "/portfolio-site-source/2KV%E6%B5%B7%E6%8A%A5%E8%A7%86%E8%A7%89/%E5%9B%BD%E5%86%85KV%E6%B5%B7%E6%8A%A5/%E7%9B%B4%E6%92%AD%E9%97%B4%E8%B4%B4%E7%89%87.JPG",
-          "title": "直播间贴片"
-        }
-      ],
-      "tone": "tone-base",
-      "services": "KV海报视觉",
-      "count": "5 个文件",
-      "brief": "本页展示“国内KV海报视觉设计”文件夹中的全部作品。"
-    },
-    {
       "id": "category-2-project-2",
       "title": "跨境KV海报",
       "en": "",
@@ -630,7 +586,7 @@
     },
     {
       "id": "category-9-project-3",
-      "title": "11月27日",
+      "title": "宠物喂食器",
       "en": "",
       "group": "AI视频",
       "scope": "AI视频",
@@ -641,17 +597,17 @@
         {
           "type": "video",
           "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/11%E6%9C%8827%E6%97%A5.mp4",
-          "title": "11月27日"
+          "title": "宠物喂食器"
         }
       ],
       "tone": "tone-base",
       "services": "AI视频",
       "count": "1 个文件",
-      "brief": "本页展示“11月27日”作品。"
+      "brief": "本页展示“宠物喂食器”作品。"
     },
     {
       "id": "category-9-project-4",
-      "title": "gemini_generated_video_5849a8ff",
+      "title": "宠物喂食器",
       "en": "",
       "group": "AI视频",
       "scope": "AI视频",
@@ -662,17 +618,17 @@
         {
           "type": "video",
           "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%AE%A0%E7%89%A9%E5%96%82%E9%A3%9F%E5%99%A8.mp4",
-          "title": "gemini_generated_video_5849a8ff"
+          "title": "宠物喂食器"
         }
       ],
       "tone": "tone-base",
       "services": "AI视频",
       "count": "1 个文件",
-      "brief": "本页展示“gemini_generated_video_5849a8ff”作品。"
+      "brief": "本页展示“宠物喂食器”作品。"
     },
     {
       "id": "category-9-project-5",
-      "title": "微信视频2026-11-27_130929_364",
+      "title": "书柜",
       "en": "",
       "group": "AI视频",
       "scope": "AI视频",
@@ -683,17 +639,17 @@
         {
           "type": "video",
           "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-11-27_130929_364.mp4",
-          "title": "微信视频2026-11-27_130929_364"
+          "title": "书柜"
         }
       ],
       "tone": "tone-base",
       "services": "AI视频",
       "count": "1 个文件",
-      "brief": "本页展示“微信视频2026-11-27_130929_364”作品。"
+      "brief": "本页展示“书柜”作品。"
     },
     {
       "id": "category-9-project-6",
-      "title": "微信视频2026-11-27_130942_431",
+      "title": "书柜",
       "en": "",
       "group": "AI视频",
       "scope": "AI视频",
@@ -704,17 +660,17 @@
         {
           "type": "video",
           "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-11-27_130942_431.mp4",
-          "title": "微信视频2026-11-27_130942_431"
+          "title": "书柜"
         }
       ],
       "tone": "tone-base",
       "services": "AI视频",
       "count": "1 个文件",
-      "brief": "本页展示“微信视频2026-11-27_130942_431”作品。"
+      "brief": "本页展示“书柜”作品。"
     },
     {
       "id": "category-9-project-7",
-      "title": "微信视频2026-11-30_154706_349",
+      "title": "家具",
       "en": "",
       "group": "AI视频",
       "scope": "AI视频",
@@ -725,13 +681,13 @@
         {
           "type": "video",
           "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-11-30_154706_349.mp4",
-          "title": "微信视频2026-11-30_154706_349"
+          "title": "家具"
         }
       ],
       "tone": "tone-base",
       "services": "AI视频",
       "count": "1 个文件",
-      "brief": "本页展示“微信视频2026-11-30_154706_349”作品。"
+      "brief": "本页展示“家具”作品。"
     },
     {
       "id": "category-9-project-8",
