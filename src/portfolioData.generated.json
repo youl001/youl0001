@@ -7,7 +7,8 @@
     "产品详情页",
     "产品包装",
     "产品拍摄精修",
-    "独立站设计"
+    "独立站设计",
+    "AI视频"
   ],
   "projects": [
     {
@@ -584,6 +585,174 @@
       "services": "独立站设计",
       "count": "1 个文件",
       "brief": "本页展示“珠宝独立站”作品。"
+    },
+    {
+      "id": "category-9-project-1",
+      "title": "宠物冰垫",
+      "en": "",
+      "group": "AI视频",
+      "scope": "AI视频",
+      "year": "2026",
+      "image": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%AE%A0%E7%89%A9%E5%86%B0%E5%9E%AB.mp4",
+      "coverType": "video",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%AE%A0%E7%89%A9%E5%86%B0%E5%9E%AB.mp4",
+          "title": "宠物冰垫"
+        }
+      ],
+      "tone": "tone-base",
+      "services": "AI视频",
+      "count": "1 个文件",
+      "brief": "本页展示“宠物冰垫”作品。"
+    },
+    {
+      "id": "category-9-project-2",
+      "title": "保温水瓶",
+      "en": "",
+      "group": "AI视频",
+      "scope": "AI视频",
+      "year": "2026",
+      "image": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E4%BF%9D%E6%B8%A9%E6%B0%B4%E7%93%B6.mp4",
+      "coverType": "video",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E4%BF%9D%E6%B8%A9%E6%B0%B4%E7%93%B6.mp4",
+          "title": "保温水瓶"
+        }
+      ],
+      "tone": "tone-base",
+      "services": "AI视频",
+      "count": "1 个文件",
+      "brief": "本页展示“保温水瓶”作品。"
+    },
+    {
+      "id": "category-9-project-3",
+      "title": "11月27日",
+      "en": "",
+      "group": "AI视频",
+      "scope": "AI视频",
+      "year": "2026",
+      "image": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/11%E6%9C%8827%E6%97%A5.mp4",
+      "coverType": "video",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/11%E6%9C%8827%E6%97%A5.mp4",
+          "title": "11月27日"
+        }
+      ],
+      "tone": "tone-base",
+      "services": "AI视频",
+      "count": "1 个文件",
+      "brief": "本页展示“11月27日”作品。"
+    },
+    {
+      "id": "category-9-project-4",
+      "title": "gemini_generated_video_5849a8ff",
+      "en": "",
+      "group": "AI视频",
+      "scope": "AI视频",
+      "year": "2026",
+      "image": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%AE%A0%E7%89%A9%E5%96%82%E9%A3%9F%E5%99%A8.mp4",
+      "coverType": "video",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%AE%A0%E7%89%A9%E5%96%82%E9%A3%9F%E5%99%A8.mp4",
+          "title": "gemini_generated_video_5849a8ff"
+        }
+      ],
+      "tone": "tone-base",
+      "services": "AI视频",
+      "count": "1 个文件",
+      "brief": "本页展示“gemini_generated_video_5849a8ff”作品。"
+    },
+    {
+      "id": "category-9-project-5",
+      "title": "微信视频2026-11-27_130929_364",
+      "en": "",
+      "group": "AI视频",
+      "scope": "AI视频",
+      "year": "2026",
+      "image": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-11-27_130929_364.mp4",
+      "coverType": "video",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-11-27_130929_364.mp4",
+          "title": "微信视频2026-11-27_130929_364"
+        }
+      ],
+      "tone": "tone-base",
+      "services": "AI视频",
+      "count": "1 个文件",
+      "brief": "本页展示“微信视频2026-11-27_130929_364”作品。"
+    },
+    {
+      "id": "category-9-project-6",
+      "title": "微信视频2026-11-27_130942_431",
+      "en": "",
+      "group": "AI视频",
+      "scope": "AI视频",
+      "year": "2026",
+      "image": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-11-27_130942_431.mp4",
+      "coverType": "video",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-11-27_130942_431.mp4",
+          "title": "微信视频2026-11-27_130942_431"
+        }
+      ],
+      "tone": "tone-base",
+      "services": "AI视频",
+      "count": "1 个文件",
+      "brief": "本页展示“微信视频2026-11-27_130942_431”作品。"
+    },
+    {
+      "id": "category-9-project-7",
+      "title": "微信视频2026-11-30_154706_349",
+      "en": "",
+      "group": "AI视频",
+      "scope": "AI视频",
+      "year": "2026",
+      "image": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-11-30_154706_349.mp4",
+      "coverType": "video",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-11-30_154706_349.mp4",
+          "title": "微信视频2026-11-30_154706_349"
+        }
+      ],
+      "tone": "tone-base",
+      "services": "AI视频",
+      "count": "1 个文件",
+      "brief": "本页展示“微信视频2026-11-30_154706_349”作品。"
+    },
+    {
+      "id": "category-9-project-8",
+      "title": "蓝牙耳机",
+      "en": "",
+      "group": "AI视频",
+      "scope": "AI视频",
+      "year": "2026",
+      "image": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E8%93%9D%E7%89%99%E8%80%B3%E6%9C%BA.mp4",
+      "coverType": "video",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "/portfolio-site-source/9AI%E8%A7%86%E9%A2%91/%E8%93%9D%E7%89%99%E8%80%B3%E6%9C%BA.mp4",
+          "title": "蓝牙耳机"
+        }
+      ],
+      "tone": "tone-base",
+      "services": "AI视频",
+      "count": "1 个文件",
+      "brief": "本页展示“蓝牙耳机”作品。"
     }
   ]
 }

@@ -36,10 +36,11 @@ const galleryEnglishLabelByGroup = {
   '产品包装': 'PACKAGING DESIGN',
   '产品拍摄精修': 'PRODUCT RETOUCHING',
   '独立站设计': 'WEBSITE DESIGN',
+  'AI视频': 'AI PRODUCT VIDEO',
 }
 
 const homeProjects = projects
-  .filter((project) => project.id !== 'category-8-project-2')
+  .filter((project) => !['category-8-project-2', 'category-9-project-2', 'category-9-project-3', 'category-9-project-4', 'category-9-project-5', 'category-9-project-6', 'category-9-project-7', 'category-9-project-8'].includes(project.id))
 
 function useScrollMotion(routeKey) {
   useEffect(() => {
