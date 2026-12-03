@@ -101,7 +101,7 @@ function IntroExperience() {
     document.body.classList.add('is-locked')
     document.body.classList.add('is-intro-active')
     document.body.classList.remove('is-intro-ready')
-    const leaveTimer = window.setTimeout(() => setLeaving(true), reduced ? 80 : 2200)
+    const leaveTimer = window.setTimeout(() => setLeaving(true), reduced ? 80 : 1100)
     const hideTimer = window.setTimeout(() => {
       setHidden(true)
       document.body.classList.remove('is-locked')
@@ -110,7 +110,7 @@ function IntroExperience() {
         document.body.classList.add('is-intro-ready')
         readyTimer = window.setTimeout(() => document.body.classList.remove('is-intro-ready'), 3100)
       }
-    }, reduced ? 180 : 3280)
+    }, reduced ? 180 : 1480)
     return () => {
       clearTimeout(leaveTimer)
       clearTimeout(hideTimer)
@@ -122,32 +122,11 @@ function IntroExperience() {
   if (hidden) return null
   return <div className={`intro-screen ${leaving ? 'is-leaving' : ''}`} aria-label="欢迎来到 Youl 的作品集">
     <div className="intro-loader" role="status" aria-label="页面加载中">
-      <span className="intro-orbit intro-orbit-primary" aria-hidden="true" />
-      <span className="intro-orbit intro-orbit-secondary" aria-hidden="true" />
-      <span className="intro-core" aria-hidden="true" />
+      <span className="intro-panel intro-panel-primary" aria-hidden="true" />
+      <span className="intro-panel intro-panel-accent" aria-hidden="true" />
+      <span className="intro-panel intro-panel-muted" aria-hidden="true" />
     </div>
-    <span className="intro-curtain" aria-hidden="true" />
   </div>
-}
-
-function PageTransition({ transition, onDone }) {
-  const [phase, setPhase] = useState('ready')
-  useEffect(() => {
-    document.body.classList.add('is-locked')
-    const frame = requestAnimationFrame(() => setPhase('covering'))
-    const coverTimer = window.setTimeout(() => {
-      transition.run()
-      setPhase('covered')
-    }, 1000)
-    const doneTimer = window.setTimeout(onDone, 1480)
-    return () => {
-      cancelAnimationFrame(frame)
-      clearTimeout(coverTimer)
-      clearTimeout(doneTimer)
-      document.body.classList.remove('is-locked')
-    }
-  }, [transition])
-  return <div className={`page-transition is-${phase}`} aria-hidden="true"><div className="page-transition-oval" /></div>
 }
 
 function Header({ menuOpen, setMenuOpen }) {
@@ -543,9 +522,7 @@ function Contact() {
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const [transition, setTransition] = useState(null)
   const [page, setPage] = useState(() => window.location.hash.startsWith('#/projects') ? 'projects' : 'home')
-  const samePageTransitionRef = useRef(false)
   useScrollMotion(page)
   useEffect(() => {
     const observer = new IntersectionObserver((entries) => entries.forEach((entry) => entry.isIntersecting && entry.target.classList.add('is-visible')), { threshold: .12 })
@@ -574,7 +551,7 @@ function App() {
     }
     const navigate = (event) => {
       const anchor = event.target instanceof Element ? event.target.closest('a[href^="#"]') : null
-      if (!anchor || transition || samePageTransitionRef.current || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+      if (!anchor || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
       const hash = anchor.getAttribute('href')
       if (!hash) return
       const route = hash.startsWith('#/') ? routeDetails(hash) : null
@@ -588,33 +565,15 @@ function App() {
       })()
       if (!run) return
       event.preventDefault()
-      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
       const isSameHomePage = route && page === 'home' && route.destination === 'home'
       if (isSameHomePage) {
-        const updateSamePage = () => {
-          window.history.pushState(null, '', hash)
-          const element = document.getElementById(route.targetId)
-          if (element) element.scrollIntoView({ block: 'start', behavior: 'instant' })
-          else window.scrollTo({ top: 0, behavior: 'instant' })
-        }
-        if (reducedMotion || !document.startViewTransition) {
-          updateSamePage()
-          return
-        }
-        samePageTransitionRef.current = true
-        document.documentElement.classList.add('same-page-transition')
-        const viewTransition = document.startViewTransition(updateSamePage)
-        viewTransition.finished.finally(() => {
-          document.documentElement.classList.remove('same-page-transition')
-          samePageTransitionRef.current = false
-        })
+        window.history.pushState(null, '', hash)
+        const element = document.getElementById(route.targetId)
+        if (element) element.scrollIntoView({ block: 'start', behavior: 'instant' })
+        else window.scrollTo({ top: 0, behavior: 'instant' })
         return
       }
-      if (reducedMotion) {
-        run()
-        return
-      }
-      setTransition({ run, hash })
+      run()
     }
     const restore = () => {
       const hash = window.location.hash
@@ -630,8 +589,8 @@ function App() {
       document.removeEventListener('click', navigate)
       window.removeEventListener('popstate', restore)
     }
-  }, [transition, page])
-  return <><IntroExperience />{transition && <PageTransition transition={transition} onDone={() => setTransition(null)} />}<Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} /><main id={page === 'projects' ? 'top' : undefined} key={page}>{page === 'home' ? <><div className="hero-overlap"><Hero /></div><About /><OrbitServices /></> : <Work />}</main><Contact /></>
+  }, [page])
+  return <><IntroExperience /><Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} /><main id={page === 'projects' ? 'top' : undefined} key={page}>{page === 'home' ? <><div className="hero-overlap"><Hero /></div><About /><OrbitServices /></> : <Work />}</main><Contact /></>
 }
 
 export default App
